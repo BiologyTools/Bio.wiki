@@ -1,4 +1,4 @@
-BioImage b = BioImage.OpenFile("file");
+`BioImage b = BioImage.OpenFile("file");
 ImageView v = new ImageView(b);
 ZCT cord = v.GetCoordinate();
 ROI r = ROI.CreatePoint(cord, 0, 0);
@@ -8,4 +8,4 @@ g.pen = new Pen(new ColorS(ushort.MaxValue, ushort.MaxValue, ushort.MaxValue),10
 g.DrawLine(0,0,100,100);
 g.Dispose();
 v.UpdateImage();
-v.UpdateView();
+v.UpdateView();`
