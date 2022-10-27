@@ -1,5 +1,3 @@
-# Usage
-Initialize application by calling "new NodeView(args)" with command line arguments in your main method.
 BioImage b = BioImage.OpenFile("file");
 ImageView v = new ImageView(b);
 ZCT cord = v.GetCoordinate();
