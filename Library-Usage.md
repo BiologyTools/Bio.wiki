@@ -1,4 +1,4 @@
-`BioImage b = BioImage.OpenFile("file");
+BioImage b = BioImage.OpenFile("file");
 
 ImageView v = new ImageView(b);
 
@@ -19,4 +19,3 @@ g.Dispose();
 v.UpdateImage();
 
 v.UpdateView();
-`
