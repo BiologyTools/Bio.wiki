@@ -19,3 +19,6 @@ g.Dispose();
 v.UpdateImage();
 
 v.UpdateView();
+
+//Lets save the result
+BioImage.SaveFile("file","path");
