@@ -1,3 +1,5 @@
+App.Initialize();
+
 BioImage b = BioImage.OpenFile("file");
 
 ImageView v = new ImageView(b);
