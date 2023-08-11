@@ -72,7 +72,7 @@ v.UpdateView();
 //Images.images table with the filename as an ID.
 BioImage.SaveFile("file","path");
 
-//To convert between different pixel formats we can call for example ToRGB24
-b.ToRGB24();
+//To convert between different pixel formats we can call for example To24Bit.
+b.To24Bit();
 
 ```
