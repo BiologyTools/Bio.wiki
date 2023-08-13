@@ -35,7 +35,10 @@ BufferInfo bi = GetTile(b, new ZCT(0,0,0), 0, 100, 100, 600, 600);
 
 //You can display an image with the ImageView control which can display
 // Pyramidal, Whole-Slide, and Series of images.
+//For BioCore
 ImageView v = new ImageView(b);
+//For BioGTK & BioLib
+ImageView v = ImageView.Create(b);
 
 //To get the current coordinate of the ImageView you can call GetCoordinate.
 ZCT cord = v.GetCoordinate();
